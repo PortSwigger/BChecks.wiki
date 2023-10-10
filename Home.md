@@ -14,4 +14,4 @@ You can find the documentation [here](https://portswigger.net/burp/documentation
 This was nicely explained [here](https://twitter.com/TomLefley/status/1668256067015397376?s=20).
 
 5. How do I find or manipulate request data using a regular expression?
-You can find some example RegEx's that people have found useful [here](ttps://github.com/PortSwigger/BChecks/wiki/RegEx)
+You can find some example RegEx's that people have found useful [here](https://github.com/PortSwigger/BChecks/wiki/RegEx)
