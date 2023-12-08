@@ -5,3 +5,14 @@
 
 ### Trimming a string to a specific length
 To trim the _path_ variable to 42 characters, one can use: `regex_replace({path}, "?<=^.{42}).*" , "")`
+
+### Using regex_replace to extract data from the middle of a string
+The logic behind this one is to use two regex_replace statements and feed the results of one into the other, so we can replace the beginning and end of the string with "" and leave ourselves with the bit in the middle we’re interested in.
+
+For example, if we wanted to use this to find data in the middle of the request body:
+
+* First of all, trim off the end of the string using:
+`{regex_replace({base.request.body},"<insert_your_regex_here>","")}`
+
+* Then take that and use it as the string source for the next regex_replace and trim off the beginning of the string
+`{regex_replace{{regex_replace({base.request.body},"<insert_your_regex_here>","")},"insert_your_regex_here>",""}`
