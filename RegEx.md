@@ -16,3 +16,19 @@ For example, if we wanted to use this to find data in the middle of the request 
 
 * Then take that and use it as the string source for the next regex_replace and trim off the beginning of the string
 `{regex_replace{{regex_replace({base.request.body},"<insert_your_regex_here>","")},"insert_your_regex_here>",""}`
+
+### Using capture groups with placeholders
+
+You can use capture groups in regex_replace, which could be useful for inserting details into the middle of a string, for example:
+
+If you have the following URL
+
+`https://ginandjuice.shop/test1/test2/`
+
+You could use the following regex_replace statement to insert another level into the middle of the path
+
+`{regex_replace(base.request.url.path,"(^.*\/)(.*\/$)","mynewpath/")}`
+
+To get
+
+`https://ginandjuice.shop/test1/mynewpath/test2/`
