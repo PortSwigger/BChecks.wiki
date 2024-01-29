@@ -4,7 +4,7 @@ BChecks can be categorized as either passive or active.
 
 ## Passive
 These cannot issue requests and can only infer the presence of vulnerabilities based on the response provided to the seed request. 
-A passive BChecks should use the construct:
+A passive BCheck should use the construct:
 
 `given response then`
 
