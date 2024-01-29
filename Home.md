@@ -17,4 +17,4 @@ This was nicely explained [here](https://twitter.com/TomLefley/status/1668256067
 You can find some example RegEx's that people have found useful [here](https://github.com/PortSwigger/BChecks/wiki/RegEx)
 
 6. What are the different types of BCheck?
-The different type are determined by the _given... then_ construct. More details can be found [here]().
+The different type are determined by the _given... then_ construct. More details can be found [here](https://github.com/PortSwigger/BChecks/wiki/BCheck-Types).
