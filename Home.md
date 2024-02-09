@@ -5,7 +5,7 @@ Welcome to the BChecks wiki!
 See this [blog post](https://portswigger.net/blog/bchecks-houston-we-have-a-solution) for an introduction. You can also watch our Burp Suite Short on [YouTube](https://www.youtube.com/watch?v=NaiQMJk4nus).
 
 2. Do BChecks have a formal grammar?
-Yes! You can find the BNF for the v1-beta BCheck grammar [here](https://github.com/PortSwigger/BChecks/wiki/BChecks-V1%E2%80%90Beta-grammar-definition). If you require the BNF for the v2-beta support, you can [email PortSwigger support](mailto://support@portswigger.net?subject=BCheck%20v2-beta%20BNF).
+Yes! You can find the BNF for the v1-beta BCheck grammar [here](https://github.com/PortSwigger/BChecks/wiki/BChecks-V1%E2%80%90Beta-grammar-definition). If you require the BNF for the v2-beta support, you can [email PortSwigger support](mailto:support@portswigger.net?subject=BCheck%20v2-beta%20BNF).
 
 3. Where can I find the BCheck documentation?
 You can find the documentation [here](https://portswigger.net/burp/documentation/scanner/bchecks).
