@@ -21,3 +21,6 @@ The different type are determined by the _given... then_ construct. More details
 
 7. How can I develop my BChecks?
 As BChecks are text-based, you can use any text editor. However, for a richer development environment, you can use the [BSCode editor](https://www.youtube.com/watch?v=KgBQrx0Cy7s) within Burp Suite Professional.
+
+8. Can I run a scan that only uses BChecks?
+There is a built in BCheck only configuration. See [here](https://github.com/PortSwigger/BChecks/wiki/Running-a-BCheck-only-enabled-scan) for more details.
