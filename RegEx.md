@@ -32,3 +32,9 @@ You could use the following regex_replace statement to insert another level into
 To get
 
 `https://ginandjuice.shop/test1/mynewpath/test2/`
+
+### Excluding specific cases from a regex match
+
+If you have created regex to match a string (in this example, MyMatch followed by 13 alphanumeric characters) but there are cases where a false positive may start with the same string, these can be excluded:
+
+`if {latest.response} matches “\b((?:MyMatch[A-Z0-9]{13})\b(?<! MyMatchFALSEPOSITIVE)"`
